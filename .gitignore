@@ -141,7 +141,7 @@ Compiler/DL/checkpoint/*
 
 # GFA temp file
 Compiler/GFA/*.json
-*.json
+
 
 *.dSYM
 *.onnx

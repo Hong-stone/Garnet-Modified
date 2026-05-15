@@ -9,6 +9,7 @@
 #include <cstring>
 #include <string>
 #include <vector>
+#include <cstdint>
 using namespace std;
 
 #include "Tools/CheckVector.h"
